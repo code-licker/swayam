@@ -1,0 +1,26 @@
+{
+  "name": "swayam",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Swayam — 100% open-source, local-first, self-hostable personal knowledge & life companion (Journaling, Exercise, Accounting).",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.22.0",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "i18n:check": "node scripts/i18n-check.mjs",
+    "docs:check": "node scripts/docs-check.mjs",
+    "docs:ai-context": "node scripts/docs-ai-context.mjs"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.3"
+  }
+}

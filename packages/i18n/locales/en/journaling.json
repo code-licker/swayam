@@ -1,0 +1,27 @@
+{
+  "moduleTitle": "Journaling",
+  "capture": {
+    "scanPage": "Scan Journal Page",
+    "pickGallery": "Choose from Gallery",
+    "manualEntry": "Write Manually",
+    "alignGuide": "Align postmark at top-right and postcard at bottom-right"
+  },
+  "fields": {
+    "entryDate": "Date",
+    "starRating": "Day Rating",
+    "reflectionPrompt": "I will remember today by...",
+    "stampNotes": "Quick Notes",
+    "triviaQuestion": "Daily Prompt",
+    "triviaAnswer": "Your Answer"
+  },
+  "ocr": {
+    "processingLocal": "Extracting text locally on your device...",
+    "reviewTitle": "Review Extracted Entry",
+    "engineLabel": "Extracted with {{engine}}"
+  },
+  "stats": {
+    "currentStreak": "Current Streak",
+    "averageRating": "Average Rating",
+    "totalEntries": "Total Entries"
+  }
+}

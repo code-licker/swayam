@@ -1,0 +1,29 @@
+{
+  "appName": "Swayam",
+  "tagline": "Knowledge of Oneself",
+  "navigation": {
+    "home": "Home",
+    "journal": "Journal",
+    "calendar": "Calendar",
+    "stats": "Stats",
+    "settings": "Settings"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "search": "Search",
+    "retry": "Retry"
+  },
+  "themes": {
+    "title": "Appearance Theme",
+    "swayamClassicLight": "Swayam Classic",
+    "jagrukJournal27": "Jagruk Journal 27",
+    "jagrukJournal27Subtitle": "Inspired by 2027 Jagruk Journal"
+  },
+  "storage": {
+    "chooseFolderTitle": "Choose your Swayam folder",
+    "chooseFolderBody": "Keep all journal photos and encrypted/SQLite backups inside a folder you own."
+  }
+}

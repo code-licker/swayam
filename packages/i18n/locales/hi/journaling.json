@@ -1,0 +1,27 @@
+{
+  "moduleTitle": "दैनिक डायरी",
+  "capture": {
+    "scanPage": "पेज स्कैन करें",
+    "pickGallery": "गैलरी से चुनें",
+    "manualEntry": "स्वयं लिखें",
+    "alignGuide": "ऊपर-दाएँ पोस्टमार्क और नीचे-दाएँ पोस्टकार्ड को फ़्रेम में रखें"
+  },
+  "fields": {
+    "entryDate": "दिनांक",
+    "starRating": "दिन की रेटिंग",
+    "reflectionPrompt": "मैं आज के दिन को इस तरह याद रखूँगा...",
+    "stampNotes": "मुख्य नोट्स",
+    "triviaQuestion": "दैनिक प्रश्न",
+    "triviaAnswer": "आपका उत्तर"
+  },
+  "ocr": {
+    "processingLocal": "आपके फ़ोन पर स्थानीय रूप से टेक्स्ट निकाला जा रहा है...",
+    "reviewTitle": "निकाले गए टेक्स्ट की समीक्षा करें",
+    "engineLabel": "{{engine}} द्वारा निकाला गया"
+  },
+  "stats": {
+    "currentStreak": "वर्तमान स्ट्रीक",
+    "averageRating": "औसत रेटिंग",
+    "totalEntries": "कुल प्रविष्टियाँ"
+  }
+}

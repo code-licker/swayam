@@ -1,0 +1,29 @@
+{
+  "appName": "स्वयं (Swayam)",
+  "tagline": "स्वयं का ज्ञान",
+  "navigation": {
+    "home": "होम",
+    "journal": "डायरी",
+    "calendar": "कैलेंडर",
+    "stats": "आँकड़े",
+    "settings": "सेटिंग्स"
+  },
+  "actions": {
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "edit": "संपादित करें",
+    "delete": "हटाएँ",
+    "search": "खोजें",
+    "retry": "पुनः प्रयास करें"
+  },
+  "themes": {
+    "title": "थीम चुनें",
+    "swayamClassicLight": "स्वयं क्लासिक",
+    "jagrukJournal27": "जागरूक जर्नल 27",
+    "jagrukJournal27Subtitle": "2027 जागरूक जर्नल से प्रेरित"
+  },
+  "storage": {
+    "chooseFolderTitle": "अपना स्वयं फ़ोल्डर चुनें",
+    "chooseFolderBody": "अपने सभी जर्नल फ़ोटो और SQLite बैकअप अपने फ़ोल्डर में सुरक्षित रखें।"
+  }
+}

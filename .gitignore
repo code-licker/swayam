@@ -1,0 +1,33 @@
+# Dependencies & Package Manager
+node_modules/
+.pnpm-store/
+
+# Build & Cache Outputs
+dist/
+build/
+.turbo/
+.generated/
+
+# Mobile Native Builds & Secrets
+apps/mobile/android/app/build/
+apps/mobile/android/.gradle/
+apps/mobile/ios/Pods/
+apps/mobile/ios/build/
+*.keystore
+*.jks
+*.mobileprovision
+
+# Local AI Models & User Data
+*.onnx
+*.gguf
+*.tflite
+*.sqlite
+*.db
+*.db-wal
+*.db-shm
+
+# Environment & IDE
+.env
+.env.local
+.DS_Store
+Thumbs.db
